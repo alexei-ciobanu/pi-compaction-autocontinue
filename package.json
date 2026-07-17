@@ -1,0 +1,45 @@
+{
+	"name": "@alexei-ciobanu/pi-compaction-autocontinue",
+	"version": "0.1.0",
+	"private": true,
+	"description": "Automatically continue Pi tasks after threshold context compaction",
+	"type": "module",
+	"license": "MIT",
+	"homepage": "https://github.com/alexei-ciobanu/pi-compaction-autocontinue",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/alexei-ciobanu/pi-compaction-autocontinue.git"
+	},
+	"keywords": [
+		"pi-package",
+		"pi-extension",
+		"pi-coding-agent",
+		"compaction",
+		"continuation"
+	],
+	"pi": {
+		"extensions": [
+			"./src/index.ts"
+		]
+	},
+	"scripts": {
+		"test": "vitest run",
+		"typecheck": "tsc --noEmit",
+		"lint": "biome check .",
+		"lint:fix": "biome check --write .",
+		"check": "tsc --noEmit && biome check . && vitest run"
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-coding-agent": "*"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^2.5.4",
+		"@earendil-works/pi-coding-agent": "^0.80.10",
+		"@types/node": "^24.0.0",
+		"typescript": "^6.0.0",
+		"vitest": "^4.0.0"
+	},
+	"engines": {
+		"node": ">=22.0.0"
+	}
+}
