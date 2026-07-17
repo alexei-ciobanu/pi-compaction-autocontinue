@@ -33,6 +33,25 @@ It deliberately does not act after:
 
 An informational notification is shown in TUI and RPC modes when an automatic continuation is queued.
 
+## Toggle
+
+Use the slash command with no argument (or `status`) to show the current state:
+
+```text
+/compaction-autocontinue
+/compaction-autocontinue status
+```
+
+Enable or disable automatic continuation immediately:
+
+```text
+/compaction-autocontinue on
+/compaction-autocontinue off
+```
+
+The choice is persisted globally in `~/.pi/agent/settings.json` under `compactionAutocontinue.enabled`, so it applies to
+future sessions as well. Automatic continuation is enabled by default when the setting is absent.
+
 ## Install
 
 ```bash
@@ -41,7 +60,7 @@ pi install git:github.com/alexei-ciobanu/pi-compaction-autocontinue
 
 Run `/reload` in an existing Pi session, or start a new session.
 
-To disable it, use `pi config` to disable the package extension or remove it:
+To disable the entire package instead, use `pi config` to disable the package extension or remove it:
 
 ```bash
 pi remove git:github.com/alexei-ciobanu/pi-compaction-autocontinue
