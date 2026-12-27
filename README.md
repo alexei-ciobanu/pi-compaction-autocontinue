@@ -1,5 +1,13 @@
 # pi-compaction-autocontinue
 
+> **Retired — no longer maintained.** Pi can now continue an active task after automatic
+> threshold compaction without this extension. Try the native behavior first. This does
+> not mean that manual compaction or an already finished task will start another turn.
+>
+> If installed, use `pi list` to find the registered source, then `pi remove <source>`
+> and restart Pi. The code and original documentation below remain available for older
+> versions. The description of Pi's behavior reflects the time this extension was written.
+
 A small extension for the [Pi coding agent](https://pi.dev) that automatically continues the current task after
 threshold context compaction.
 
